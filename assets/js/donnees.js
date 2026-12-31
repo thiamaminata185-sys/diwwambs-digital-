@@ -1,9 +1,9 @@
 // === À MODIFIER ===
-const WHATSAPP = "221XXXXXXXXX";   // votre numéro, sans + ni espaces
+const WHATSAPP = "221762975525";   // votre numéro, sans + ni espaces
 const EMAIL = "diwambsdigital@gmail.com";  // votre e-mail
-const TELEPHONE = "+221 XX XXX XX XX";
+const TELEPHONE = "+221 76 297 55 25";
 // Mettez le lien de vos pages à la place de "#"
-const RESEAUX = { facebook: "#", instagram: "#", linkedin: "www.linkedin.com/in/dicko-diédhiou-33526435a", tiktok: "#" };
+const RESEAUX = { facebook: "https://www.facebook.com/share/1FeSNwuJmz/", instagram: "https://www.instagram.com/diwambs?dmpr=MTBmMzB3ejJlbnV3dg==", linkedin: "https://www.linkedin.com/in/diwambs-digital-51045a459?utm_source=share_via&utm_content=profile&utm_medium=member_android", tiktok: "https://www.tiktok.com/@diwambs.digital?_r=1&_t=ZS-9Ch3u3GEy61" };
 // Photos dans assets/img/equipe/
 const EQUIPE = [
   { nom: "Aminata Thiam", role: "Informaticienne gestionnaire", photo: "amina.jpg" },
