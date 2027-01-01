@@ -23,9 +23,9 @@ const PROJETS = [
   { titre: "Exemple : application de gestion de stock", image: "projet4.png" }
 ];
 // Images à placer dans assets/img/pubs/  ex : { titre: "Promo", image: "promo.jpg" }
-const PUBS = [ { titre: " ", image: "pub1.jpeg" } ,
-  { titre: " ", image: "pub2.jpeg" },
-  { titre: " ", image: "pub3.jpeg" },{ titre: " ", image: "pub4.jpeg" }
+const PUBS = [ { titre: " ", image: "pub1.png" } ,
+  { titre: " ", image: "pub2.png" },
+  { titre: " ", image: "pub3.png" },{ titre: " ", image: "pub4.png" }
   ];
 
 function afficher(id, dossier, liste) {
